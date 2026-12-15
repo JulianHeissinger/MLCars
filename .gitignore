@@ -127,3 +127,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ML-Agents training
+/.venv/
+/results/
